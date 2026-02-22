@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-background">
       <Script
-        src="https://cdn.jsdelivr.net/npm/@typebot.io/js@0/dist/web.js'"
+        src="https://cdn.jsdelivr.net/npm/@typebot.io/js@0/dist/web.js"
         strategy="afterInteractive"
         onLoad={() => {
           // @ts-ignore
